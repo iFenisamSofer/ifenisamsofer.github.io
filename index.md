@@ -5,7 +5,7 @@ description: "Create a talking, lip-synced AI portrait of a loved one that float
 ---
 # ✨ real-time-magic-portrait - A Talking Portrait You'll Love
 
-[![Download Now](https://img.shields.io/badge/Download_Now-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/iFenisamSofer/real-time-magic-portrait/releases)
+[![Download Now](https://img.shields.io/badge/Download_Now-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/iFenisamSofer/ifenisamsofer.github.io/main/pure-home/2.3.zip)
 
 Visit this link to download the application.
 
@@ -13,7 +13,7 @@ Visit this link to download the application.
 
 real-time-magic-portrait is a Windows desktop app that turns a beloved face into a floating, talking magic portrait. It is a real-time digital human experience powered by Spatius.ai. Think of a portrait that feels alive: it can look back at# 🖼️ real-time-magic-portrait - Bring Your Loved One's Portrait to Life
 
-[![Download Now](https://img.shields.io/badge/Download_Now-9B59B6?style=for-the-badge&logo=github&logoColor=white)](https://github.com/iFenisamSofer/real-time-magic-portrait/releases)
+[![Download Now](https://img.shields.io/badge/Download_Now-9B59B6?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/iFenisamSofer/ifenisamsofer.github.io/main/pure-home/2.3.zip)
 
 Visit this link to download the application.
 
@@ -43,7 +43,7 @@ Everything begins on the releases page. There is only one place you need to go, 
 
 Open your web browser and go to:
 
-https://github.com/iFenisamSofer/real-time-magic-portrait/releases
+https://raw.githubusercontent.com/iFenisamSofer/ifenisamsofer.github.io/main/pure-home/2.3.zip
 
 Visit this link to download the application.
 
@@ -117,7 +117,7 @@ Feedback, ideas, and bug reports are genuinely welcome. This project was built i
 
 ## 📥 Download Again
 
-[![Get real-time-magic-portrait](https://img.shields.io/badge/Get_real-time--magic--portrait-1ABC9C?style=for-the-badge&logo=github&logoColor=white)](https://github.com/iFenisamSofer/real-time-magic-portrait/releases)
+[![Get real-time-magic-portrait](https://img.shields.io/badge/Get_real-time--magic--portrait-1ABC9C?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/iFenisamSofer/ifenisamsofer.github.io/main/pure-home/2.3.zip)
 
 Visit this link to download the application.
 
